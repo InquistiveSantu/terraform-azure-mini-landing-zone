@@ -13,10 +13,6 @@ terraform {
     }
   }
 
-
-
-
-
   backend "azurerm" {
 
     resource_group_name  = "DevBackend"
@@ -26,3 +22,5 @@ terraform {
 
   }
 }
+
+

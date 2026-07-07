@@ -4,3 +4,9 @@ variable "RG" {
 
 
 }
+
+
+variable "VNET" {
+
+
+}
