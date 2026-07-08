@@ -9,3 +9,9 @@ output "azurerm_virtual_network" {
   value = module.azurerm_virtual_network.azurerm_virtual_network_name
 
 }
+
+output "azurerm_subnet" {
+
+  value = module.azurerm_subnet.azurerm_subnet
+
+}

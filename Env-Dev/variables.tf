@@ -10,3 +10,7 @@ variable "VNET" {
 
 
 }
+
+variable "SUBNET" {
+
+}
